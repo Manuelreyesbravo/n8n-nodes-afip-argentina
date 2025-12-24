@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 60">
+  <rect width="60" height="60" rx="8" fill="#75AADB"/>
+  <text x="30" y="24" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="white" text-anchor="middle">AFIP</text>
+  <text x="30" y="42" font-family="Arial, sans-serif" font-size="7" fill="white" text-anchor="middle">ARGENTINA</text>
+  <rect x="10" y="48" width="40" height="4" fill="#75AADB"/>
+  <rect x="10" y="48" width="13" height="4" fill="#75AADB"/>
+  <rect x="23" y="48" width="14" height="4" fill="white"/>
+  <rect x="37" y="48" width="13" height="4" fill="#75AADB"/>
+</svg>
