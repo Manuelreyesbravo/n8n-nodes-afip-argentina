@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-afip-argentina",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Nodo n8n para integración con AFIP Argentina - Factura Electrónica, CUIT/CUIL, cotización dólar, UVA",
   "keywords": [
     "n8n-community-node-package",
